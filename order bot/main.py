@@ -2,7 +2,7 @@ from telegram import Update, ReplyKeyboardMarkup, KeyboardButton, InlineKeyboard
 from telegram.ext import Updater, CommandHandler, MessageHandler, Filters, CallbackContext, ConversationHandler, \
     CallbackQueryHandler
 
-TOKEN = "8839722842:AAEEWvsocp8uRadoBdnjv15JoAgBtB-Bxgc"
+TOKEN = ""
 
 user_cart = {}
 user_address = {}
